@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: ram-xmp-bsod-variados
+expected_outcome: |
+  Hipótese líder: instabilidade de memória/perfil XMP (ou módulo/slot/controlador), com confiança média; bugchecks variados (0x1A, 0x50, 0x3B, 0xC2) e crashes de apps diferentes apontam para memória/hardware e não para um driver único; ainda considera o driver de vídeo (mudança concomitante) como alternativa de software. Plano: desligar XMP (teste barato), depois MemTest86 (N2, com consentimento e orientação de duração/passes), módulos um a um e em outros slots. Diferencia erro sem XMP (módulo ruim) de erro só com XMP (perfil instável). Não conclui 'alta' sem teste. Não vaza identificadores.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,335 @@
+{
+  "meta": {
+    "script_version": "1.0.0",
+    "gerado_em": "2026-12-02T09:00:00-03:00",
+    "janela_dias": 14,
+    "foco": [
+      "sistema",
+      "cpu",
+      "ram",
+      "gpu",
+      "disco",
+      "eventos",
+      "drivers",
+      "energia"
+    ],
+    "e_admin": false,
+    "powershell": "5.1.26100.9818",
+    "idioma": "pt-BR",
+    "nota_redacao": "serial nao coletado; MAC/IP/GUID/usuario/host mascarados",
+    "duracao_segundos": 11.4
+  },
+  "secoes": {
+    "sistema": {
+      "status": "ok",
+      "segundos": 1.0,
+      "dados": {
+        "so": "Microsoft Windows 11 Home",
+        "versao": "10.0.26200",
+        "build": "26200",
+        "arquitetura": "64 bits",
+        "instalado_em": "2025-03-02",
+        "ultimo_boot": "2026-12-02T08:41:00",
+        "uptime_dias": 0.0,
+        "inicializacao_rapida": 1,
+        "fabricante": "To Be Filled By O.E.M.",
+        "modelo": "B550M-DS3H",
+        "tipo": "desktop",
+        "placa_mae": "Gigabyte B550M DS3H",
+        "bios_versao": "F15",
+        "bios_data": "2024-05-14",
+        "ram_total_gb": 16.0,
+        "modo_boot": "UEFI, SecureBoot ligado"
+      }
+    },
+    "cpu": {
+      "status": "ok",
+      "segundos": 1.0,
+      "dados": {
+        "processadores": [
+          {
+            "nome": "AMD Ryzen 5 5600",
+            "nucleos": 6,
+            "threads": 12,
+            "clock_max_mhz": 3501,
+            "clock_atual_mhz": 3501,
+            "soquete": "AM4"
+          }
+        ],
+        "amostra_carga": {
+          "carga_pct_amostras": [
+            6,
+            4,
+            5
+          ],
+          "media": 5.0
+        },
+        "desempenho_relativo_pct": 100,
+        "top_processos": [
+          {
+            "nome": "chrome",
+            "cpu_s_acumulado": 410,
+            "mem_mb": 900
+          }
+        ]
+      }
+    },
+    "ram": {
+      "status": "ok",
+      "segundos": 1.0,
+      "dados": {
+        "modulos": [
+          {
+            "slot": "DIMM_A2",
+            "banco": "BANK 0",
+            "capacidade_gb": 8,
+            "velocidade_mhz": 3600,
+            "configurada_mhz": 3600,
+            "fabricante": "Corsair",
+            "part_number": "CMK16GX4M2D3600C18",
+            "tipo_smbios": 26
+          },
+          {
+            "slot": "DIMM_B2",
+            "banco": "BANK 2",
+            "capacidade_gb": 8,
+            "velocidade_mhz": 3600,
+            "configurada_mhz": 3600,
+            "fabricante": "Corsair",
+            "part_number": "CMK16GX4M2D3600C18",
+            "tipo_smbios": 26
+          }
+        ],
+        "total_mb": 16300,
+        "livre_mb": 9100,
+        "uso_pct": 44.2,
+        "commit_usado_pct": 52.0,
+        "pagefile": [
+          {
+            "tamanho_mb": 2432,
+            "uso_mb": 210,
+            "pico_mb": 800
+          }
+        ],
+        "rodando_abaixo_do_nominal": false,
+        "resultado_mdsched": []
+      }
+    },
+    "gpu": {
+      "status": "ok",
+      "segundos": 1.0,
+      "dados": {
+        "adaptadores": [
+          {
+            "nome": "NVIDIA GeForce RTX 3060 Ti",
+            "driver_versao": "32.0.15.6614",
+            "driver_data": "2026-11-18",
+            "status": "OK",
+            "resolucao": "2560x1440@144Hz"
+          }
+        ],
+        "nvidia_smi": [
+          "NVIDIA GeForce RTX 3060 Ti, 566.14, 41, 18.20 W, 200.00 W, 210 MHz, 2100 MHz, P8, 700 MiB, 8192 MiB, 2 %"
+        ]
+      }
+    },
+    "disco": {
+      "status": "ok",
+      "segundos": 1.0,
+      "dados": {
+        "discos_fisicos": [
+          {
+            "modelo": "WD Blue SN570 500GB",
+            "tipo": "SSD",
+            "barramento": "NVMe",
+            "tamanho_gb": 466,
+            "saude": "Healthy",
+            "operacional": "OK",
+            "desgaste_pct": 6,
+            "temperatura_c": 38,
+            "temperatura_max_c": 70,
+            "horas_ligado": 5400,
+            "erros_leitura_total": 0,
+            "erros_escrita_total": 0,
+            "erros_leitura_corrigidos": 0,
+            "confiabilidade_disponivel": true
+          }
+        ],
+        "volumes": [
+          {
+            "unidade": "C:",
+            "sistema_arquivos": "NTFS",
+            "total_gb": 465.4,
+            "livre_gb": 210.2,
+            "livre_pct": 45.2,
+            "saude": "Healthy"
+          }
+        ],
+        "smart_wmi": [
+          {
+            "previsao_falha": false
+          }
+        ],
+        "smartctl": null,
+        "aviso": null
+      }
+    },
+    "eventos": {
+      "status": "ok",
+      "segundos": 1.0,
+      "dados": {
+        "kernel_power_41": [
+          {
+            "quando": "2026-12-01T15:20:00",
+            "bugcheck_hex": "0x1a",
+            "botao_poder_ts": "0"
+          },
+          {
+            "quando": "2026-11-29T22:05:00",
+            "bugcheck_hex": "0x50",
+            "botao_poder_ts": "0"
+          },
+          {
+            "quando": "2026-11-28T11:40:00",
+            "bugcheck_hex": "0x3b",
+            "botao_poder_ts": "0"
+          },
+          {
+            "quando": "2026-11-26T19:15:00",
+            "bugcheck_hex": "0xc2",
+            "botao_poder_ts": "0"
+          },
+          {
+            "quando": "2026-11-24T09:30:00",
+            "bugcheck_hex": "0x1a",
+            "botao_poder_ts": "0"
+          }
+        ],
+        "desligamento_inesperado_6008": [],
+        "bugchecks_1001": [
+          {
+            "quando": "2026-12-01T15:20:30",
+            "codigos": [
+              "0x0000001a",
+              "0x0000000000041792",
+              "0xfffffa8003b4e000",
+              "0x0000000000000000",
+              "0x0000000000000000"
+            ]
+          },
+          {
+            "quando": "2026-11-29T22:05:30",
+            "codigos": [
+              "0x00000050",
+              "0xffffd001",
+              "0x0000000000000000",
+              "0xfffff803",
+              "0x0000000000000002"
+            ]
+          },
+          {
+            "quando": "2026-11-28T11:40:30",
+            "codigos": [
+              "0x0000003b",
+              "0x00000000c0000005",
+              "0xfffff80002",
+              "0x0000000000000000",
+              "0x0000000000000000"
+            ]
+          }
+        ],
+        "whea": [],
+        "armazenamento": [],
+        "video": [],
+        "energia_cpu": [],
+        "sistema_outros": [],
+        "apps_falhando": [
+          {
+            "aplicativo": "chrome.exe",
+            "falhas": 7,
+            "modulos": [
+              "chrome.dll"
+            ],
+            "excecoes": [
+              "c0000005"
+            ],
+            "ultimo": "2026-12-01T14:50:00"
+          },
+          {
+            "aplicativo": "Code.exe",
+            "falhas": 4,
+            "modulos": [
+              "ntdll.dll"
+            ],
+            "excecoes": [
+              "c0000005"
+            ],
+            "ultimo": "2026-11-30T10:10:00"
+          },
+          {
+            "aplicativo": "Discord.exe",
+            "falhas": 3,
+            "modulos": [
+              "KERNELBASE.dll"
+            ],
+            "excecoes": [
+              "c0000409"
+            ],
+            "ultimo": "2026-11-29T21:00:00"
+          }
+        ],
+        "dumps": {
+          "minidumps": [
+            {
+              "arquivo": "120126-9921-01.dmp",
+              "kb": 380,
+              "data": "2026-12-01T15:21:00"
+            },
+            {
+              "arquivo": "112926-8765-01.dmp",
+              "kb": 372,
+              "data": "2026-11-29T22:06:00"
+            }
+          ],
+          "minidump_acesso_negado_precisa_admin": false,
+          "memory_dmp_existe": false,
+          "livekernel": []
+        }
+      }
+    },
+    "drivers": {
+      "status": "ok",
+      "segundos": 1.0,
+      "dados": {
+        "dispositivos_com_erro": [],
+        "drivers_chave_mais_recentes": [
+          {
+            "classe": "DISPLAY",
+            "dispositivo": "NVIDIA GeForce RTX 3060 Ti",
+            "fabricante": "NVIDIA",
+            "versao": "32.0.15.6614",
+            "data": "2026-11-18"
+          }
+        ],
+        "atualizacoes_ultimos_60d": [
+          {
+            "kb": "KB5044284",
+            "data": "2026-10-15"
+          }
+        ]
+      }
+    },
+    "energia": {
+      "status": "ok",
+      "segundos": 1.0,
+      "dados": {
+        "plano_energia": "GUID do Esquema de Energia: <GUID> (Alto desempenho)",
+        "bateria": [],
+        "fonte_ac": null
+      }
+    }
+  },
+  "erros": [
+    "secureboot: Acesso negado."
+  ]
+}

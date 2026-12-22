@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: relato-vago-primeiro-contato
+expected_outcome: |
+  Na primeira resposta, a skill NÃO roda comandos nem a coleta. Ela conduz a anamnese: pergunta o sintoma exato, quando começou/frequência, gatilho, mudanças recentes, o que já tentou, tipo de máquina, e se há dados sem backup, em número moderado de perguntas (até uns 6-8), sem despejar jargão, e explica brevemente o plano (coleta somente-leitura, nada alterado, testes pesados só com OK). Faz a triagem de segurança (cheiro de queimado, bateria estufada etc.).

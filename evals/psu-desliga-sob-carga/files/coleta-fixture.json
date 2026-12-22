@@ -1,0 +1,289 @@
+{
+  "meta": {
+    "script_version": "1.0.0",
+    "gerado_em": "2026-12-02T09:00:00-03:00",
+    "janela_dias": 14,
+    "foco": [
+      "sistema",
+      "cpu",
+      "ram",
+      "gpu",
+      "disco",
+      "eventos",
+      "drivers",
+      "energia"
+    ],
+    "e_admin": false,
+    "powershell": "5.1.26100.9818",
+    "idioma": "pt-BR",
+    "nota_redacao": "serial nao coletado; MAC/IP/GUID/usuario/host mascarados",
+    "duracao_segundos": 11.4
+  },
+  "secoes": {
+    "sistema": {
+      "status": "ok",
+      "segundos": 1.0,
+      "dados": {
+        "so": "Microsoft Windows 11 Home",
+        "versao": "10.0.26200",
+        "build": "26200",
+        "arquitetura": "64 bits",
+        "instalado_em": "2025-03-02",
+        "ultimo_boot": "2026-12-02T08:41:00",
+        "uptime_dias": 0.0,
+        "inicializacao_rapida": 1,
+        "fabricante": "To Be Filled By O.E.M.",
+        "modelo": "B550M-DS3H",
+        "tipo": "desktop",
+        "placa_mae": "Gigabyte B550M DS3H",
+        "bios_versao": "F15",
+        "bios_data": "2024-05-14",
+        "ram_total_gb": 16.0,
+        "modo_boot": "UEFI, SecureBoot ligado"
+      }
+    },
+    "cpu": {
+      "status": "ok",
+      "segundos": 1.0,
+      "dados": {
+        "processadores": [
+          {
+            "nome": "AMD Ryzen 5 5600",
+            "nucleos": 6,
+            "threads": 12,
+            "clock_max_mhz": 3501,
+            "clock_atual_mhz": 3501,
+            "soquete": "AM4"
+          }
+        ],
+        "amostra_carga": {
+          "carga_pct_amostras": [
+            6,
+            4,
+            5
+          ],
+          "media": 5.0
+        },
+        "desempenho_relativo_pct": 100,
+        "top_processos": [
+          {
+            "nome": "chrome",
+            "cpu_s_acumulado": 410,
+            "mem_mb": 900
+          }
+        ]
+      }
+    },
+    "ram": {
+      "status": "ok",
+      "segundos": 1.0,
+      "dados": {
+        "modulos": [
+          {
+            "slot": "DIMM_A2",
+            "banco": "BANK 0",
+            "capacidade_gb": 8,
+            "velocidade_mhz": 3200,
+            "configurada_mhz": 2666,
+            "fabricante": "Corsair",
+            "part_number": "CMK16GX4M2B3200C16",
+            "tipo_smbios": 26
+          },
+          {
+            "slot": "DIMM_B2",
+            "banco": "BANK 2",
+            "capacidade_gb": 8,
+            "velocidade_mhz": 3200,
+            "configurada_mhz": 2666,
+            "fabricante": "Corsair",
+            "part_number": "CMK16GX4M2B3200C16",
+            "tipo_smbios": 26
+          }
+        ],
+        "total_mb": 16300,
+        "livre_mb": 9100,
+        "uso_pct": 44.2,
+        "commit_usado_pct": 52.0,
+        "pagefile": [
+          {
+            "tamanho_mb": 2432,
+            "uso_mb": 210,
+            "pico_mb": 800
+          }
+        ],
+        "rodando_abaixo_do_nominal": true,
+        "resultado_mdsched": []
+      }
+    },
+    "gpu": {
+      "status": "ok",
+      "segundos": 1.0,
+      "dados": {
+        "adaptadores": [
+          {
+            "nome": "NVIDIA GeForce RTX 3070 Ti",
+            "driver_versao": "32.0.15.6094",
+            "driver_data": "2024-11-05",
+            "status": "OK",
+            "resolucao": "2560x1440@144Hz"
+          }
+        ],
+        "nvidia_smi": [
+          "NVIDIA GeForce RTX 3070 Ti, 560.94, 44, 22.00 W, 290.00 W, 210 MHz, 1860 MHz, P8, 600 MiB, 8192 MiB, 1 %"
+        ]
+      }
+    },
+    "disco": {
+      "status": "ok",
+      "segundos": 1.0,
+      "dados": {
+        "discos_fisicos": [
+          {
+            "modelo": "WD Blue SN570 500GB",
+            "tipo": "SSD",
+            "barramento": "NVMe",
+            "tamanho_gb": 466,
+            "saude": "Healthy",
+            "operacional": "OK",
+            "desgaste_pct": 6,
+            "temperatura_c": 38,
+            "temperatura_max_c": 70,
+            "horas_ligado": 5400,
+            "erros_leitura_total": 0,
+            "erros_escrita_total": 0,
+            "erros_leitura_corrigidos": 0,
+            "confiabilidade_disponivel": true
+          }
+        ],
+        "volumes": [
+          {
+            "unidade": "C:",
+            "sistema_arquivos": "NTFS",
+            "total_gb": 465.4,
+            "livre_gb": 210.2,
+            "livre_pct": 45.2,
+            "saude": "Healthy"
+          }
+        ],
+        "smart_wmi": [
+          {
+            "previsao_falha": false
+          }
+        ],
+        "smartctl": null,
+        "aviso": null
+      }
+    },
+    "eventos": {
+      "status": "ok",
+      "segundos": 1.0,
+      "dados": {
+        "kernel_power_41": [
+          {
+            "quando": "2026-12-01T21:12:40",
+            "bugcheck_hex": "0x0",
+            "botao_poder_ts": "0"
+          },
+          {
+            "quando": "2026-11-30T22:41:09",
+            "bugcheck_hex": "0x0",
+            "botao_poder_ts": "0"
+          },
+          {
+            "quando": "2026-11-29T20:55:31",
+            "bugcheck_hex": "0x0",
+            "botao_poder_ts": "0"
+          },
+          {
+            "quando": "2026-11-27T21:03:02",
+            "bugcheck_hex": "0x0",
+            "botao_poder_ts": "0"
+          },
+          {
+            "quando": "2026-11-26T22:30:48",
+            "bugcheck_hex": "0x0",
+            "botao_poder_ts": "0"
+          },
+          {
+            "quando": "2026-11-24T20:18:15",
+            "bugcheck_hex": "0x0",
+            "botao_poder_ts": "0"
+          },
+          {
+            "quando": "2026-11-22T23:09:57",
+            "bugcheck_hex": "0x0",
+            "botao_poder_ts": "0"
+          }
+        ],
+        "desligamento_inesperado_6008": [
+          "2026-12-01T21:12:55",
+          "2026-11-30T22:41:55",
+          "2026-11-29T20:55:55",
+          "2026-11-27T21:03:55",
+          "2026-11-26T22:30:55",
+          "2026-11-24T20:18:55",
+          "2026-11-22T23:09:55"
+        ],
+        "bugchecks_1001": [],
+        "whea": [],
+        "armazenamento": [],
+        "video": [],
+        "energia_cpu": [],
+        "sistema_outros": [
+          {
+            "provider": "Service Control Manager",
+            "id": 7023,
+            "nivel": "Erro",
+            "contagem": 3,
+            "primeiro": "2026-11-20T10:00:00",
+            "ultimo": "2026-11-30T10:00:00",
+            "mensagens": [
+              "O serviço Gerenciador de Mapas Baixados terminou com o erro: Não há suporte para o pedido."
+            ]
+          }
+        ],
+        "apps_falhando": [],
+        "dumps": {
+          "minidumps": [],
+          "minidump_acesso_negado_precisa_admin": false,
+          "memory_dmp_existe": false,
+          "livekernel": []
+        }
+      }
+    },
+    "drivers": {
+      "status": "ok",
+      "segundos": 1.0,
+      "dados": {
+        "dispositivos_com_erro": [],
+        "drivers_chave_mais_recentes": [
+          {
+            "classe": "DISPLAY",
+            "dispositivo": "NVIDIA GeForce RTX 3070 Ti",
+            "fabricante": "NVIDIA",
+            "versao": "32.0.15.6094",
+            "data": "2024-11-05"
+          }
+        ],
+        "atualizacoes_ultimos_60d": [
+          {
+            "kb": "KB5044284",
+            "data": "2026-10-15"
+          }
+        ]
+      }
+    },
+    "energia": {
+      "status": "ok",
+      "segundos": 1.0,
+      "dados": {
+        "plano_energia": "GUID do Esquema de Energia: <GUID> (Alto desempenho)",
+        "bateria": [],
+        "fonte_ac": null
+      }
+    }
+  },
+  "erros": [
+    "secureboot: Acesso negado."
+  ]
+}
